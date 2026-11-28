@@ -1,6 +1,6 @@
 # Ecosistema MANZO AI — Restaurant Manager Control Room
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.19, Multi-locale Command Center — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.20, International Compliance Index — Store Experience.
 
 ## Avvio
 
@@ -48,3 +48,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - La simulazione 01 è il pannello iniziale; Bistrot resta laboratorio indipendente. Semafori con testo, registro ordinato, accessi diretti, presidio sintetico della simulazione e riporto anomalie. Nessun dato della simulazione proviene automaticamente da Bistrot.
 
 - `assets/js/workspace.js`: profili locali di direzione/consulenza, selezione, archivi separati per chiave (legacy L1 invariato), confronto sintetico scenario, backup per locale. Limite 12 profili e quota browser. Nessun account o sincronizzazione.
+
+- `assets/js/legal-index.js`: 22 riferimenti ufficiali iniziali, filtri territorio/materia/ricerca, giurisdizione locale, fonti distinte per UK. Indice documentale, non motore legale. Ricognizione 28/11/2026.

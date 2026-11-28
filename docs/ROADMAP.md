@@ -34,3 +34,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.6.2 — Scenario Command Center (v0.18): semafori operativi, simulazione 01 in prima pagina, accesso diretto e presidio quotidiano sintetico. Integrazione analitica con i moduli dello scenario da sviluppare.
 
 - Sprint 8.6.3 — Multi-locale Command Center (v0.19): profili e archivi separati, selezione del locale, quadro sintetico degli incarichi, backup per locale. Integrazione analitica scenario e strumenti da sviluppare.
+
+- Sprint 8.6.4 — International Compliance Index (v0.20): giurisdizione del locale, indice ufficiale filtrabile, distinzione norme e guide. Requisito permanente: ogni nuova regola documenta fonte, territorio, validità, eccezioni e test. Integrazione analitica turni/agenda nello scenario e audit normativo completo ancora aperti.
