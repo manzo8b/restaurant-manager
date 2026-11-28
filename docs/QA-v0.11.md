@@ -26,3 +26,5 @@ Obiettivi predefiniti: 5 giorni archiviati, 24 tappe documentate, 3 revisioni po
 - PASS: dati mensili conservati
 
 Totale 21 verifiche. Test del modello puro; non test browser o persistenza reale. La v0.10 aveva 18 test del modello guida, documentati separatamente. Integrazione e compatibilità strutturale verificate tramite patch univoche; collaudo browser, stampa, import/export e deployment restano aperti.
+
+Rifinitura: riepilogo compatto immediatamente sotto il saluto e nota specifica del servizio corrente, richiesta per conteggiare la tappa Servizio; nota archiviata e svuotata all'avanzamento. La modifica è stata verificata per corrispondenza delle patch, non sottoposta a nuovo test browser o regressione dei test guida.
