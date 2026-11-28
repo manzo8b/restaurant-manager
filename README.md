@@ -1,6 +1,6 @@
 # MANZO Restaurant Manager
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.7, Sprint 8.3 — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.8, Sprint 8.4 — Store Experience.
 
 ## Avvio
 
@@ -23,3 +23,6 @@ Progetto indipendente da [Risto-Lab](https://github.com/manzo8b/risto-lab). Ness
 - `docs/QA-v0.7.md`: esiti dei test di calcolo e limiti.
 
 Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. GitHub Pages può registrare IP per sicurezza. Vedi le note legali; prima di estendere il servizio serve definire l'informativa completa e i contatti del titolare.
+
+- `assets/js/administration.js`: cassa, POS, RT simulato, prima nota, giornale, mastro e verifica documentale.
+- `docs/QA-v0.8.md`: test aritmetici del modulo. I casi POS e contabili sono indipendenti dal turno.

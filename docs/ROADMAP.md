@@ -5,7 +5,7 @@
 - Sprint 8.2 — People Management & Workforce Planning (v0.6)
 - Sprint 8.2.1 — Repository Foundation: migrazione del codice approvato; GitHub Pages e collaudo del sito da verificare
 - Sprint 8.3 — Financial Intelligence & Labour Cost Control (v0.7; implementazione e test unitari, browser da collaudare)
-- Sprint 8.4 — Cash & Administration (proposta)
+- Sprint 8.4 — Cash & Administration (v0.8; modello unitario verificato, collaudo browser aperto)
 - Sprint 8.5 — Compliance, Inspection & Risk (proposta)
 - Sprint 9 — Validazione operativa e collaudo effettivo
 
