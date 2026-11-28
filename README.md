@@ -1,6 +1,6 @@
 # Ecosistema MANZO AI — Restaurant Manager Control Room
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.16, Inspection Simulator — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.17, BA Digital Twin — Store Experience.
 
 ## Avvio
 
@@ -42,3 +42,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `assets/js/control-visual.js`: schema assonometrico, indicatori circolari e timeline turni derivati dal presidio locale. N/D per dati mancanti. Il prodotto appartiene all'Ecosistema MANZO AI.
 
 - `assets/js/inspection.js`: sei casi istituzionali italiani, protocollo ACCO, richieste documentali, decisioni, azioni e riesame didattico. Registro persistente tra giornate, distinto dalle CAPA originali.
+
+- `assets/js/ba-twin.js`: primo caso Digital Twin indipendente, BA, 23 persone ipotizzate nell'organico, quattro emergenze, valutazione STOP/LIMIT/GO didattica, capacità e ricavi ipotetici, storico progressivo. Nessuna integrazione automatica con Bistrot MANZO.

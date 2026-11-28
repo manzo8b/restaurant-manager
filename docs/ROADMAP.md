@@ -28,3 +28,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.4.7 — Visual Control Room (v0.15): identità Ecosistema MANZO AI, vista assonometrica, grafici operativi e timeline turni; collaudo browser da effettuare.
 
 - Sprint 8.5 — Compliance, Inspection & Risk Management (v0.16): simulatore sei autorità, ACCO e fascicoli persistenti; collaudo browser da effettuare.
+
+- Sprint 8.6.1 — BA Digital Twin (v0.17): primo scenario multi-evento, conseguenze condizionali e persistenza delle criticità; nuovi scenari e integrazione con i turni da sviluppare.
