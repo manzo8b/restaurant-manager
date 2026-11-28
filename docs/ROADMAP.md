@@ -24,3 +24,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.4.5 — First Day Briefing (v0.13): saluto neutro personalizzabile, onboarding da manager, casi e dossier. Collaudo browser da effettuare.
 
 - Sprint 8.4.6 — Daily Operational Control (v0.14): presidio, pause, pulizie, agenda fornitori/rifiuti/manutenzione, riporto lacune; collaudo browser da effettuare.
+
+- Sprint 8.4.7 — Visual Control Room (v0.15): identità Ecosistema MANZO AI, vista assonometrica, grafici operativi e timeline turni; collaudo browser da effettuare.

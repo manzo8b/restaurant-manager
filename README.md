@@ -1,6 +1,6 @@
-# MANZO Restaurant Manager
+# Ecosistema MANZO AI — Restaurant Manager Control Room
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.14, Daily Operational Control — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.15, Visual Control Room — Store Experience.
 
 ## Avvio
 
@@ -38,3 +38,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `assets/js/first-day.js`: preparazione al nuovo incarico, 10 schede documentali, tre casi con riscontro, dossier locale e collegamento alla giornata corrente senza sovrascrivere una data esistente. Roadmap orientativa 90 giorni, non simulazione integrale.
 
 - `assets/js/daily-presidio.js`: apertura, chiavi e mandato, turni importati, presenze, proposta pause e cambi, pulizia, agenda ricorrente e manutenzione. Frequenze e procedure reali da configurare; nessuna certificazione.
+
+- `assets/js/control-visual.js`: schema assonometrico, indicatori circolari e timeline turni derivati dal presidio locale. N/D per dati mancanti. Il prodotto appartiene all'Ecosistema MANZO AI.
