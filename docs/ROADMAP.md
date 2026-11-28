@@ -18,3 +18,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.4.2 — Manager Guided Home (v0.10): guida alla prossima azione, percorso di 6 tappe e accessi diretti; test unitari del modello, browser da collaudare.
 
 - Sprint 8.4.3 — Progressive Journey & Weekly Goals (v0.11): archiviazione giornaliera, registro verifiche pregresse, obiettivi e grafici. Test unitari, browser da collaudare.
+
+- Sprint 8.4.4 — Manager Control Room (v0.12): interfaccia operativa, priorità e telemetria, schede di dettaglio; test unitari del modello, browser da collaudare.
