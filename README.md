@@ -62,3 +62,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - v0.25: piano squadra nello scenario 01, importazione esplicita del calendario del locale, sostituzioni, pause e copertura, riferimento territoriale, riesame necessario per GO/LIMIT; giornate successive richiedono riconferma.
 
 - v0.26: calendario operativo dello scenario (7/30 giorni), aperture e chiavi, fornitori, pulizia, rifiuti, manutenzione, caffè/rigenerazione/filtri; ricorrenze documentate e arretrati persistenti. Nessuna frequenza imposta; letture consumi manuali.
+
+- v0.27: rapporto direzionale scenario 01 con fasce orarie, consuntivi e budget netti, coperti, conti, ore-persona e costo; totali per misura solo se completi, picco, ticket ponderato, CSV/JSON e stampa. Rapporto storico del laboratorio mantenuto separato.

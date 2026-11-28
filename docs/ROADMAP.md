@@ -49,3 +49,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.8.1 — Integrated Operations / Crew (v0.25): calendario, postazioni, presenze e pause integrati nello scenario. Agenda e report aggregati ancora da integrare.
 
 - Sprint 8.8.2 — Integrated Facility & Supply Management (v0.26): calendario tecnico e apertura integrati, scadenze e anomalie persistenti. Report aggregato, misuratori automatici, modifica controllata delle programmazioni e collaudo browser ancora aperti.
+
+- Sprint 8.8.3 — Daily Management Report v0.27: report orario e totale per locale/giornata, KPI e riepilogo operativo; archivio giornaliero. Report settimanale, import POS automatico e collaudo browser ancora aperti.
