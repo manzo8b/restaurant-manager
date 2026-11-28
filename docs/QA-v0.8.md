@@ -27,3 +27,5 @@ Laboratorio personale, soli dati sintetici. Fonti di progetto: A06 Cash Manageme
 - schema incompleto respinto: PASS
 
 Totale 22 verifiche. Test eseguiti sulla funzione matematica effettivamente serializzata in administration.js, non nel browser. Patch univoche; compatibilità strutturale con schema 2 (administration facoltativo). Da provare runtime, import/export effettivi, stampa (in particolare schede mastro espanse), persistenza e Safari. Non integra RT, POS, SdI o banche. Note legali e privacy mantenute.
+
+Il campo RT originale resta modificabile esplicitamente, senza automatismi fra stato sintetico e fascicolo.
