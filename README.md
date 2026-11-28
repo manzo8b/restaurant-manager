@@ -58,3 +58,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - v0.23: registro sicurezza alimentare dello scenario 01, fonti territoriali, temperature con limiti dichiarati, evidenze, non conformità e riesame persistente; blocco didattico GO/LIMIT. Non costituisce HACCP né attestazione.
 
 - v0.24: registro amministrativo scenario 01 (cassa, POS, fatture, budget, scadenze), prima nota, EUR/GBP, eccezioni e fonti fiscali. Nessun invio o certificazione.
+
+- v0.25: piano squadra nello scenario 01, importazione esplicita del calendario del locale, sostituzioni, pause e copertura, riferimento territoriale, riesame necessario per GO/LIMIT; giornate successive richiedono riconferma.
