@@ -40,3 +40,6 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.7.1 — International Working Time Intelligence (v0.21): audit preliminare orari, riposi e pause, fonti territoriali, applicazione esplicita parametro riposo; integrazione scenario con motori analitici e audit CCNL aperti.
 
 - Design Gate — Control Room v0.22: mockup approvato, sviluppo su branch di collaudo; go-live dopo verifica e autorizzazione. Sprint 8.7.2 sospeso.
+
+- Design v0.22 approvato dall’utente e integrato in main 28/11/2026. Browser reale non collaudato dal runtime.
+- Sprint 8.7.2 — International Food Safety & Hygiene Intelligence v0.23: registro operativo dello scenario, fonti territoriali e blocco delle anomalie aperte. Non ancora un piano HACCP completo o integrazione analitica con il laboratorio.
