@@ -1,6 +1,6 @@
 # MANZO Restaurant Manager
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.10, Manager Guided Home — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.11, Manager Guided Home & Weekly Progress — Store Experience.
 
 ## Avvio
 
@@ -30,3 +30,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `assets/js/scheduler.js`: generatore automatico 7 giorni, 14 giorni e mese intero, con disponibilità ricorrenti e richieste per data. Proposta euristica, solo dati fittizi; limiti settimanali e riposi interni al periodo, non verifica CCNL. Export JSON e CSV.
 
 - `assets/js/manager-home.js`: guida operativa dinamica, saluto locale facoltativo, tappe documentali e priorità della simulazione. Nessuna fase viene marcata automaticamente come verificata.
+
+- `assets/js/journey.js`: giornate progressive, archivi locali (massimo 60 e limite dimensionale), verifiche pregresse, obiettivi settimanali e grafici; nessuna ripresa automatica. Il caso didattico esistente continua fra le giornate, non è un generatore di casi nuovi. Le configurazioni dei turni, il laboratorio mensile e i casi contabili indipendenti restano disponibili.

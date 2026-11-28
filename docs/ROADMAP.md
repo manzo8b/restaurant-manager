@@ -16,3 +16,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.4.1 — Smart Workforce Scheduler (v0.9; 7/14 giorni e mese intero; test unitari, browser da collaudare)
 
 - Sprint 8.4.2 — Manager Guided Home (v0.10): guida alla prossima azione, percorso di 6 tappe e accessi diretti; test unitari del modello, browser da collaudare.
+
+- Sprint 8.4.3 — Progressive Journey & Weekly Goals (v0.11): archiviazione giornaliera, registro verifiche pregresse, obiettivi e grafici. Test unitari, browser da collaudare.
