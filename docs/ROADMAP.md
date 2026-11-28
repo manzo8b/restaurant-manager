@@ -20,3 +20,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.4.3 — Progressive Journey & Weekly Goals (v0.11): archiviazione giornaliera, registro verifiche pregresse, obiettivi e grafici. Test unitari, browser da collaudare.
 
 - Sprint 8.4.4 — Manager Control Room (v0.12): interfaccia operativa, priorità e telemetria, schede di dettaglio; test unitari del modello, browser da collaudare.
+
+- Sprint 8.4.5 — First Day Briefing (v0.13): saluto neutro personalizzabile, onboarding da manager, casi e dossier. Collaudo browser da effettuare.
