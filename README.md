@@ -1,6 +1,6 @@
 # MANZO Restaurant Manager
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.9, Smart Workforce Scheduler — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.10, Manager Guided Home — Store Experience.
 
 ## Avvio
 
@@ -28,3 +28,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `docs/QA-v0.8.md`: test aritmetici del modulo. I casi POS e contabili sono indipendenti dal turno.
 
 - `assets/js/scheduler.js`: generatore automatico 7 giorni, 14 giorni e mese intero, con disponibilità ricorrenti e richieste per data. Proposta euristica, solo dati fittizi; limiti settimanali e riposi interni al periodo, non verifica CCNL. Export JSON e CSV.
+
+- `assets/js/manager-home.js`: guida operativa dinamica, saluto locale facoltativo, tappe documentali e priorità della simulazione. Nessuna fase viene marcata automaticamente come verificata.
