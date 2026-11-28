@@ -15,3 +15,5 @@ Home commerciale sostituita da sala di controllo compatta, tema chiaro MANZO. Qu
 - PASS: RT detailed declaration pending
 
 Totale 10. Test puri; patch univoche per integrazione. Non collaudati browser, viewport, stampa, persistenza o accessibilità con tecnologie assistive. GitHub Pages da verificare. Il catalogo è mantenuto come pannello separato, non eliminato.
+
+Rifinitura: pulsante avanzamento con attributo dedicato (evita ID duplicato), ritorno alla sala di controllo dopo archiviazione e accesso al footer completo dal pannello Supporto. Verifiche strutturali, non test browser.
