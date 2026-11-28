@@ -60,3 +60,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - v0.24: registro amministrativo scenario 01 (cassa, POS, fatture, budget, scadenze), prima nota, EUR/GBP, eccezioni e fonti fiscali. Nessun invio o certificazione.
 
 - v0.25: piano squadra nello scenario 01, importazione esplicita del calendario del locale, sostituzioni, pause e copertura, riferimento territoriale, riesame necessario per GO/LIMIT; giornate successive richiedono riconferma.
+
+- v0.26: calendario operativo dello scenario (7/30 giorni), aperture e chiavi, fornitori, pulizia, rifiuti, manutenzione, caffè/rigenerazione/filtri; ricorrenze documentate e arretrati persistenti. Nessuna frequenza imposta; letture consumi manuali.
