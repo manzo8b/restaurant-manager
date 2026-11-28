@@ -12,3 +12,5 @@
 ## Criteri aperti
 
 Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione integrale del nuovo schema, calendario settimanale e vincoli contrattuali da verificare. Nessuna integrazione con Risto-Lab in questa migrazione. Separazione in moduli specialistici rinviata per evitare regressioni della logica v0.6.
+
+- Sprint 8.4.1 — Smart Workforce Scheduler (v0.9; 7/14 giorni e mese intero; test unitari, browser da collaudare)
