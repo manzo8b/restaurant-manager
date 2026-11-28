@@ -28,3 +28,5 @@ Dati fittizi. Apertura con autorizzazione ordinaria/temporanea dichiarata, rifer
 - PASS: risultato senza evidenza non valido
 
 Totale 25. Sintassi JavaScript verificata. Browser, backup, rendering e deployment da collaudare.
+
+Rifinitura: pulsante di aggiornamento dell'agenda dopo modifiche alla configurazione, accesso al presidio dal registro priorità e riferimento al produttore. Le categorie di priorità sono aggiunte al modello precedente; non costituiscono nuove condizioni automatiche di GO. Verifica sintattica, non browser.
