@@ -29,6 +29,6 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 
 - Sprint 8.5 — Compliance, Inspection & Risk Management (v0.16): simulatore sei autorità, ACCO e fascicoli persistenti; collaudo browser da effettuare.
 
-- Sprint 8.6.1 — BA Digital Twin (v0.17): primo scenario multi-evento, conseguenze condizionali e persistenza delle criticità; nuovi scenari e integrazione con i turni da sviluppare.
+- Sprint 8.6.1 — Digital Twin — Scenario 01 (v0.17): primo scenario multi-evento, conseguenze condizionali e persistenza delle criticità; nuovi scenari e integrazione con i turni da sviluppare.
 
-- Sprint 8.6.2 — BA Command Center (v0.18): semafori operativi, BA in prima pagina, accesso diretto e presidio quotidiano sintetico. Integrazione analitica con i moduli BA da sviluppare.
+- Sprint 8.6.2 — Scenario Command Center (v0.18): semafori operativi, simulazione 01 in prima pagina, accesso diretto e presidio quotidiano sintetico. Integrazione analitica con i moduli dello scenario da sviluppare.
