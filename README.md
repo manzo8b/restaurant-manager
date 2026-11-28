@@ -1,6 +1,6 @@
 # MANZO Restaurant Manager
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.13, First Day Briefing — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.14, Daily Operational Control — Store Experience.
 
 ## Avvio
 
@@ -36,3 +36,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `assets/js/control-room.js`: sala di controllo compatta, telemetria simulata, coda delle priorità, sequenza operativa e obiettivi settimanali. Schede separate per strumenti e storico. Nessun dato esterno in tempo reale.
 
 - `assets/js/first-day.js`: preparazione al nuovo incarico, 10 schede documentali, tre casi con riscontro, dossier locale e collegamento alla giornata corrente senza sovrascrivere una data esistente. Roadmap orientativa 90 giorni, non simulazione integrale.
+
+- `assets/js/daily-presidio.js`: apertura, chiavi e mandato, turni importati, presenze, proposta pause e cambi, pulizia, agenda ricorrente e manutenzione. Frequenze e procedure reali da configurare; nessuna certificazione.

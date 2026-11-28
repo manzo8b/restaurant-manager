@@ -22,3 +22,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.4.4 — Manager Control Room (v0.12): interfaccia operativa, priorità e telemetria, schede di dettaglio; test unitari del modello, browser da collaudare.
 
 - Sprint 8.4.5 — First Day Briefing (v0.13): saluto neutro personalizzabile, onboarding da manager, casi e dossier. Collaudo browser da effettuare.
+
+- Sprint 8.4.6 — Daily Operational Control (v0.14): presidio, pause, pulizie, agenda fornitori/rifiuti/manutenzione, riporto lacune; collaudo browser da effettuare.
