@@ -52,3 +52,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `assets/js/legal-index.js`: 22 riferimenti ufficiali iniziali, filtri territorio/materia/ricerca, giurisdizione locale, fonti distinte per UK. Indice documentale, non motore legale. Ricognizione 28/11/2026.
 
 - v0.21 `assets/js/working-time.js`: screening ordinario adulti IT, ES, GB e NI, audit calendario e pause, riferimenti e JSON. Non certifica conformità. Scenario e laboratorio analitico del locale ancora separati.
+
+- v0.22 (preview): `assets/js/command-center.js` e `assets/css/command-center.css` implementano il mockup approvato. Fondo bianco, palette semantica, pannelli compatti, indicatori derivati dal caso, accessi diretti. Nessun cambiamento ai motori operativi.

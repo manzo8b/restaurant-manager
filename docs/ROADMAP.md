@@ -38,3 +38,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.6.4 — International Compliance Index (v0.20): giurisdizione del locale, indice ufficiale filtrabile, distinzione norme e guide. Requisito permanente: ogni nuova regola documenta fonte, territorio, validità, eccezioni e test. Integrazione analitica turni/agenda nello scenario e audit normativo completo ancora aperti.
 
 - Sprint 8.7.1 — International Working Time Intelligence (v0.21): audit preliminare orari, riposi e pause, fonti territoriali, applicazione esplicita parametro riposo; integrazione scenario con motori analitici e audit CCNL aperti.
+
+- Design Gate — Control Room v0.22: mockup approvato, sviluppo su branch di collaudo; go-live dopo verifica e autorizzazione. Sprint 8.7.2 sospeso.
