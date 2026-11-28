@@ -1,6 +1,6 @@
 # Ecosistema MANZO AI — Restaurant Manager Control Room
 
-Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.18, Scenario Command Center — Store Experience.
+Toolkit professionale autonomo per la direzione della ristorazione. Versione 0.19, Multi-locale Command Center — Store Experience.
 
 ## Avvio
 
@@ -46,3 +46,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `assets/js/ba-twin.js`: primo caso Digital Twin indipendente, scenario 01, 23 persone ipotizzate nell'organico, quattro emergenze, valutazione STOP/LIMIT/GO didattica, capacità e ricavi ipotetici, storico progressivo. Nessuna integrazione automatica con Bistrot MANZO.
 
 - La simulazione 01 è il pannello iniziale; Bistrot resta laboratorio indipendente. Semafori con testo, registro ordinato, accessi diretti, presidio sintetico della simulazione e riporto anomalie. Nessun dato della simulazione proviene automaticamente da Bistrot.
+
+- `assets/js/workspace.js`: profili locali di direzione/consulenza, selezione, archivi separati per chiave (legacy L1 invariato), confronto sintetico scenario, backup per locale. Limite 12 profili e quota browser. Nessun account o sincronizzazione.
