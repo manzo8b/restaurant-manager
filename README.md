@@ -50,3 +50,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - `assets/js/workspace.js`: profili locali di direzione/consulenza, selezione, archivi separati per chiave (legacy L1 invariato), confronto sintetico scenario, backup per locale. Limite 12 profili e quota browser. Nessun account o sincronizzazione.
 
 - `assets/js/legal-index.js`: 22 riferimenti ufficiali iniziali, filtri territorio/materia/ricerca, giurisdizione locale, fonti distinte per UK. Indice documentale, non motore legale. Ricognizione 28/11/2026.
+
+- v0.21 `assets/js/working-time.js`: screening ordinario adulti IT, ES, GB e NI, audit calendario e pause, riferimenti e JSON. Non certifica conformità. Scenario e laboratorio analitico del locale ancora separati.
