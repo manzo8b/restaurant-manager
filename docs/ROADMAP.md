@@ -1,0 +1,14 @@
+# Roadmap MANZO Restaurant Manager
+
+- Sprint 8.0 — Manager Command Center (v0.2)
+- Sprint 8.1 — Daily Operations & Shift Handover (v0.5)
+- Sprint 8.2 — People Management & Workforce Planning (v0.6)
+- Sprint 8.2.1 — Repository Foundation: migrazione del codice approvato; GitHub Pages e collaudo del sito da verificare
+- Sprint 8.3 — Financial Intelligence & Labour Cost Control
+- Sprint 8.4 — Cash & Administration (proposta)
+- Sprint 8.5 — Compliance, Inspection & Risk (proposta)
+- Sprint 9 — Validazione operativa e collaudo effettivo
+
+## Criteri aperti
+
+Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione integrale del nuovo schema, calendario settimanale e vincoli contrattuali da verificare. Nessuna integrazione con Risto-Lab in questa migrazione. Separazione in moduli specialistici rinviata per evitare regressioni della logica v0.6.
