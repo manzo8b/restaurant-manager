@@ -43,3 +43,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 
 - Design v0.22 approvato dall’utente e integrato in main 28/11/2026. Browser reale non collaudato dal runtime.
 - Sprint 8.7.2 — International Food Safety & Hygiene Intelligence v0.23: registro operativo dello scenario, fonti territoriali e blocco delle anomalie aperte. Non ancora un piano HACCP completo o integrazione analitica con il laboratorio.
+
+- Sprint 8.7.3 — International Financial & Administrative Intelligence v0.24: registro amministrativo scenario, fonti fiscali; mastro del laboratorio separato, collaudo browser aperto.

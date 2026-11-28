@@ -24,3 +24,15 @@
 - **EWN · Allergeni · Buona pratica ufficiale** — [FSA — Allergen checklist for food businesses](https://www.gov.uk/government/publications/allergen-checklist-for-food-businesses). Checklist per direzione, cucina e sala; distinta dagli obblighi normativi.
 
 Consultare versione vigente, territorio, eccezioni, regole locali e documenti aziendali. Non certifica la conformità.
+
+## Fiscalità — ricognizione 28/11/2026
+
+- **EU · Direttiva** — [Direttiva IVA 2006/112/CE, artt. 242 e 244](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02006L0112-20250414). Contabilità e conservazione fatture; consultare testo vigente e recepimento.
+- **IT · Istruzioni ufficiali** — [Agenzia Entrate — Collegamento POS-RT](https://agenziaentrate.gov.it/portale/collegamento-pos-rt). Modalità e termini applicabili, verificare aggiornamenti.
+- **ES · Norma** — [RD 1619/2012 — facturación](https://www.boe.es/eli/es/rd/2012/11/30/1619/con). Fatture e fatture semplificate, condizioni e testo vigente.
+- **ES · Norma** — [RD 1007/2023 — sistemi di fatturazione](https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840). Requisiti, aggiornamenti, calendario ed eccezioni.
+- **ES · Norma** — [Código de Comercio — artt. 25–28](https://boe.es/buscar/act.php?id=BOE-A-1885-6627). Contabilità e libri, secondo regime applicabile.
+- **UK · Guida ufficiale** — [HMRC — Keeping VAT records](https://www.gov.uk/charge-reclaim-record-vat/keeping-vat-records). Registri IVA e obblighi digitali se applicabili.
+- **UK · Guida ufficiale** — [HMRC — VAT retail schemes](https://www.gov.uk/guidance/retail-schemes-notice-727). Daily Gross Takings se si usa uno schema retail; non coincide col contante.
+- **UK · Guida ufficiale** — [HMRC — Making Tax Digital for VAT](https://www.gov.uk/guidance/vat-tertiary-legislation/making-tax-digital-for-vat). Requisiti digitali, condizioni ed eccezioni.
+- **UK · Guida ufficiale** — [GOV.UK — Company and accounting records](https://www.gov.uk/running-a-limited-company/company-and-accounting-records). Per limited companies, non tutti i soggetti.

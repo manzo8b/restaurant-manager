@@ -56,3 +56,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - v0.22 (preview): `assets/js/command-center.js` e `assets/css/command-center.css` implementano il mockup approvato. Fondo bianco, palette semantica, pannelli compatti, indicatori derivati dal caso, accessi diretti. Nessun cambiamento ai motori operativi.
 
 - v0.23: registro sicurezza alimentare dello scenario 01, fonti territoriali, temperature con limiti dichiarati, evidenze, non conformità e riesame persistente; blocco didattico GO/LIMIT. Non costituisce HACCP né attestazione.
+
+- v0.24: registro amministrativo scenario 01 (cassa, POS, fatture, budget, scadenze), prima nota, EUR/GBP, eccezioni e fonti fiscali. Nessun invio o certificazione.
