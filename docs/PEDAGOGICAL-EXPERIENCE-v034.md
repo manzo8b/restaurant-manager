@@ -30,10 +30,10 @@ Imparare a dirigere un ristorante: comprendere, decidere, agire, verificare. Fon
 ## 5. Valutazione delle decisioni
 Coerente nel caso proposto, condizionata, da riesaminare, criticità grave. Non valutare un allievo attraverso il solo risultato economico. Non compensare una scelta critica di sicurezza o di integrità documentale con un buon risultato finanziario. La rubrica valuta solo la decisione osservata, non abilità pratiche non osservate.
 Le sette rubriche e gli otto termini del glossario sono implementati in assets/js/pedagogical-experience.js.
-Una verifica dichiarata non equivale a prova di corretta esecuzione. Il percorso deve ancora acquisire motivazioni, evidenze e correzioni dell'allievo e consentire la valutazione del docente.
+Una verifica dichiarata non equivale a prova di corretta esecuzione. La riflessione facoltativa dopo ogni decisione raccoglie motivazioni e azioni migliorative, con salvataggio esplicito, archivio locale ed export JSON. Non costituisce evidenza verificata. Rimangono da sviluppare raccolta strutturata di evidenze e valutazione del docente.
 
 ## 6. Fonti e sicurezza
 Consultare l'indice normativo per territorio e materia. Verificare testo vigente, applicabilità e procedure del locale. Il simulatore non attesta conformità né sostituisce un corso obbligatorio. Dati esclusivamente sintetici.
 
 ## 7. Validazione
-Test di copertura delle scelte e delle fasi; collaudo browser, contrasto, tastiera e stampa ancora necessari. Revisione del testo del libro e validazione delle rubriche da parte del docente prima di dichiarare completa la mappatura.
+19 verifiche logiche superate in un harness JavaScript equivalente per le asserzioni utilizzate (non Node CI); inclusi quattro test pedagogici, 288 percorsi decisionali e 294 fasi. Script inline analizzato sintatticamente anche dopo il collegamento contestuale alla normativa; collaudo browser, contrasto, tastiera e stampa ancora necessari. Revisione del testo del libro e validazione delle rubriche da parte del docente prima di dichiarare completa la mappatura.
