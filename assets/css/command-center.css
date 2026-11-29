@@ -20,3 +20,5 @@ body,body.cc-home{background:#fff;color:var(--cr-ink)}.cc-home main.shell,.cc-ho
 
 /* v0.31 storage feedback and keyboard navigation */
 .save-warning:not([hidden]){display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:2px solid #B91C26;border-radius:8px;padding:12px;margin:12px 0;background:#fff;color:#8d1820}.save-warning[hidden]{display:none!important}.save-warning span{flex:1;min-width:180px}.save-warning .btn{flex-shrink:0}#view:focus-visible{outline:3px solid #005FCC;outline-offset:3px}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #005FCC;outline-offset:2px}@media(max-width:600px){.save-warning:not([hidden]){align-items:flex-start}.save-warning .btn{width:100%}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.ba-page [tabindex='-1']:focus-visible,.dr-page [tabindex='-1']:focus-visible{outline:3px solid #005FCC;outline-offset:3px}
