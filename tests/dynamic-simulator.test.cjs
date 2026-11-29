@@ -1,0 +1,6 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),engine=require('../assets/js/dynamic-simulator.js');
+test('initial state and unique events',()=>{assert.equal(engine.initial().cash,15000);const ids=engine.events().map(e=>e.id);assert.equal(new Set(ids).size,ids.length)});
+test('immutable transition and duplicate rejection',()=>{const s=engine.initial(),n=engine.apply(s,'staff','replan');assert.equal(s.index,0);assert.equal(n.index,1);assert.throws(()=>engine.apply(n,'staff','replan'));assert.throws(()=>engine.apply(s,'staff','unknown'))});
+test('all paths preserve bounds and replay',()=>{let paths=0;function walk(s){for(const k of ['efficiency','satisfaction','safety'])assert.ok(s[k]>=0&&s[k]<=100);assert.deepEqual(engine.restore(JSON.stringify(s)),s);const e=engine.events()[s.index];if(!e){paths++;return}for(const c of e.choices)walk(engine.apply(s,e.id,c[0]))}walk(engine.initial());assert.equal(paths,288)});
+test('restore rejects invalid sequence and ignores forged metrics',()=>{assert.throws(()=>engine.restore('{"version":2,"history":[]}'));assert.throws(()=>engine.restore('{"version":1,"history":[{"eventId":"supplier","choiceId":"wait"}]}'));assert.equal(engine.restore('{"version":1,"history":[],"cash":999999}').cash,15000)});
