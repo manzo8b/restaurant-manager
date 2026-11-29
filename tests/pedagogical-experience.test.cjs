@@ -1,0 +1,7 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict');
+const engine=require('../assets/js/dynamic-simulator.js'),p=require('../assets/js/pedagogical-experience.js');
+test('seven phase lessons provide practical method and evidence',()=>{for(let i=0;i<7;i++){const l=p.lesson(i);for(const k of ['concept','simple','method','example','evidence','topic'])assert.ok(l[k]);assert.equal(l.steps.length,3)}assert.throws(()=>p.lesson(7))});
+test('all event choices have rubric coverage',()=>{for(const e of engine.events()){const r=p.rubric(e.id);assert.equal(r.criteria.length,3);assert.deepEqual(Object.keys(r.choices).sort(),e.choices.map(c=>c[0]).sort());for(const c of Object.values(r.choices)){assert.ok(['coerente','condizionata','da-rivedere','critica'].includes(c[0]));assert.ok(c[1])}}});
+test('critical decisions remain visible across every complete path',()=>{let paths=0;function walk(s){const e=engine.events()[s.index],a=p.assess(s,engine);assert.equal(a.completed+a.pending.length,7);assert.equal(a.critical,a.entries.filter(x=>x.level==='critica').length);if(e){for(const c of e.choices)walk(engine.apply(s,e.id,c[0]));return}if(s.history.some(h=>h.choiceId==='serve'||h.choiceId==='force'||h.choiceId==='hide'))assert.ok(a.critical>0);paths++}walk(engine.initial());assert.equal(paths,288)});
+test('glossary contains eight unique explained terms',()=>{const g=p.glossary();assert.equal(g.length,8);assert.equal(new Set(g.map(x=>x[0])).size,8);assert.ok(g.every(x=>x.length===4&&x.every(Boolean)))});
