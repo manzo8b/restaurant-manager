@@ -72,3 +72,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - v0.30 preview: Sprint 9.0, ora operativa esplicita, scadenze intra-giorno, gate conservativi, verifica sequenza e contenuto storico, recupero protetto di archivio non valido, ripristino atomico e separazione snapshot laboratorio/scenario. Nessuna autorizzazione reale.
 
 - v0.31 preview: protezione registro locali, esportazione grezza di tutti gli archivi, ripristino registro validato, validazione prima di autosave e avviso persistente per modifiche non salvate, focus tastiera e reduced motion. Non ripristino atomico multi-locale.
+
+- v0.32 preview: navigazione per otto aree dello scenario, accessi diretti e guida contestuale, laboratorio storico esplicitamente distinto. I registri esistenti non vengono cancellati o fusi; report e generatore turni mantengono le proprie fonti.

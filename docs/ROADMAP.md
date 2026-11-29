@@ -59,3 +59,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 9.0 — Stabilization & Quality Engineering v0.30 (preview): orario operativo simulato e gate temporali; validazione storico, recupero protetto, ripristino atomico, separazione snapshot. Collaudo browser e migrazione backup reali ancora aperti.
 
 - Sprint 9.1 — Data Reliability & UX Assurance (v0.31 preview): protezione registro e dati locali, esportazioni recupero, verifica prima di scrittura, avvisi visibili e test di regressione; collaudo browser ancora da completare.
+
+- Sprint 9.2 — Unified Restaurant Management Experience v0.32: percorso per aree, collegamenti diretti e separazione del laboratorio; unificazione completa delle registrazioni residue, simulazione temporale e browser reale ancora aperti.
