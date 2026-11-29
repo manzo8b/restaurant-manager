@@ -60,3 +60,6 @@ main.sim-shell{max-width:1180px;padding:24px;margin:auto;min-width:0}
 .sim-shell .regulatory-hub .reg-source small{display:block;color:var(--sim-muted);font-size:.78rem}
 @media(max-width:420px){.sim-shell .metric{min-height:88px;padding:10px}.sim-shell .metric strong{font-size:1.05rem}.sim-shell .metric span{font-size:.77rem}.sim-shell .day-state{font-size:.62rem}.sim-shell .day{padding:5px 1px}.sim-shell .day-number{font-size:.82rem}}
 @media(max-width:350px){.sim-shell .day-state{display:none}.sim-shell .day{min-height:32px}.sim-shell .metric strong{font-size:1rem}}
+
+.sim-shell .day-symbol{display:none;font-size:.7rem;line-height:1}
+@media(max-width:350px){.sim-shell .day-symbol{display:block}}
