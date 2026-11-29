@@ -1,0 +1,38 @@
+name: Restaurant Manager acceptance
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Node model tests
+        run: node --test tests/*.test.cjs
+      - name: Control Room regression
+        run: |
+          node tests/reliability.cjs
+          node tests/stabilization.cjs
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save playwright @axe-core/playwright
+          npx playwright install --with-deps chromium webkit
+      - name: Control Room browser smoke
+        run: node tests/browser-smoke.cjs
+      - name: Simulator browser smoke and visual evidence
+        if: ${{ !cancelled() }}
+        run: node tests/simulator-browser-smoke.cjs
+      - name: Upload visual evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: restaurant-manager-visual-qa
+          path: qa-artifacts/
+          if-no-files-found: warn
+          retention-days: 7
