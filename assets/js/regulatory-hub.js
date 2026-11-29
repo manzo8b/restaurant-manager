@@ -1,0 +1,12 @@
+'use strict';
+(function(){
+const sources=typeof LC_SRC!=='undefined'?LC_SRC:[];
+const box=document.createElement('details');box.className='regulatory-hub';box.style.cssText='position:sticky;bottom:0;z-index:5;background:white;border:1px solid #cbd9eb;border-radius:14px;padding:12px;max-width:980px;margin:12px auto;color:#152a42;box-shadow:0 2px 12px #174b941a';
+const summary=document.createElement('summary');summary.textContent='Normativa e conformità · fonti ufficiali';summary.style.cssText='cursor:pointer;color:#174b94;font-weight:700';box.append(summary);
+const inner=document.createElement('div');inner.style.cssText='max-height:40vh;overflow:auto;padding:8px';const note=document.createElement('p');note.textContent='Indice orientativo: controllare vigenza, territorio e applicabilità. Nessun riferimento certifica la conformità.';inner.append(note);
+const label=document.createElement('label');label.textContent='Territorio ';const select=document.createElement('select');for(const [id,title] of [['all','UE, Italia, Lazio, Roma'],['EU','Unione europea'],['IT','Italia'],['LAZ','Regione Lazio'],['ROM','Roma Capitale']]){const opt=document.createElement('option');opt.value=id;opt.textContent=title;select.append(opt)}label.append(select);inner.append(label);
+const filterLabel=document.createElement('label');filterLabel.textContent=' Cerca ';const input=document.createElement('input');input.type='search';filterLabel.append(input);inner.append(filterLabel);
+const rows=document.createElement('div');inner.append(rows);box.append(inner);
+function render(){rows.replaceChildren();const q=input.value.trim().toLowerCase();for(const [scope,m,type,title,url,desc] of sources.filter(x=>['EU','IT','LAZ','ROM'].includes(x[0])&&(select.value==='all'||x[0]===select.value)&&x.join(' ').toLowerCase().includes(q))){const p=document.createElement('p'),a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=title;p.append(a,document.createTextNode(' · '+scope+' · '+m+' · '+type+' — '+desc+' [Vigenza da verificare]'));rows.append(p)}if(!rows.childElementCount)rows.textContent='Nessun riferimento trovato.'}
+select.onchange=render;input.oninput=render;render();const main=document.querySelector('main');if(main)main.append(box);
+})();
