@@ -55,3 +55,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.8.3.2 — Weekly Management Report (v0.28): analisi settimanale da report giornalieri archiviati, confronto budget, ore-persona e KPI ponderati. Import automatico POS e browser reale ancora aperti.
 
 - Sprint 8.8.4 — Performance Intelligence v0.29: confronti temporali, categorie e attribuzione vendite per reparto, consumi, KPI, mensile; produttività specifica cucina/reparti e import POS da sviluppare. Audit generale prima di ulteriori sprint.
+
+- Sprint 9.0 — Stabilization & Quality Engineering v0.30 (preview): orario operativo simulato e gate temporali; validazione storico, recupero protetto, ripristino atomico, separazione snapshot. Collaudo browser e migrazione backup reali ancora aperti.

@@ -68,3 +68,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - v0.28 (preview): rapporto settimanale lun–dom per locale e territorio, solo giornate archiviate, subtotali e medie ponderate sui giorni con tutte le misure complete, righe parziali e assenti esplicite; export JSON e stampa.
 
 - v0.29 (preview): Performance Intelligence: confronto giorno precedente e stesso giorno settimana precedente, coppie settimanali omogenee, consuntivi categoria/reparto con quadrature, Food/Beverage/Prime Cost e report mensile con copertura esplicita. Dati manuali, solo scenario.
+
+- v0.30 preview: Sprint 9.0, ora operativa esplicita, scadenze intra-giorno, gate conservativi, verifica sequenza e contenuto storico, recupero protetto di archivio non valido, ripristino atomico e separazione snapshot laboratorio/scenario. Nessuna autorizzazione reale.
