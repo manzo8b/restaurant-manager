@@ -66,3 +66,22 @@ main.sim-shell{max-width:1180px;padding:24px;margin:auto;min-width:0}
 
 /* Print only the operational calendar and economic reports; no duplicated lessons or archive controls. */
 @media print{.sim-shell #sim-turn,.sim-shell #sim-learning,.sim-shell #sim-legal,.sim-shell #sim-archive,.sim-shell #sim-legacy-twin,.sim-shell #notice{display:none!important}.sim-shell .sim-panel section{border:0;padding:4px 0;margin:8px 0}.sim-shell .sim-overview-grid{display:block}.sim-shell .sim-overview-grid>section{margin:8px 0}.sim-shell #financial details{break-inside:auto}.sim-shell #financial summary{break-after:avoid}}
+
+/* Final print polish: use page space efficiently and avoid trailing empty areas. */
+@media print{
+html,body{height:auto!important;min-height:0!important;margin:0!important;padding:0!important}
+main.sim-shell{display:block;width:100%;max-width:none;margin:0;padding:0;min-height:0!important;font-size:10pt;line-height:1.35}
+.sim-shell .sim-header{display:block;margin:0 0 8px}
+.sim-shell .sim-header h1{font-size:21pt;margin:4px 0}
+.sim-shell .sim-panel>h2{font-size:15pt;margin:8px 0 3px}
+.sim-shell .sim-panel section h2{font-size:12pt;margin:5px 0}
+.sim-shell .sim-panel h3{font-size:11pt;margin:6px 0 3px;break-after:avoid}
+.sim-shell .sim-panel p{margin:3px 0}
+.sim-shell .metric{min-height:0;padding:7px;gap:3px}
+.sim-shell .calendar{gap:3px}
+.sim-shell .day{padding:3px;min-height:0}
+.sim-shell .week-label{margin-top:4px}
+.sim-shell #financial details{margin:5px 0;padding:7px;border-radius:4px}
+.sim-shell .report-row{padding:4px 0}
+.sim-shell #sim-business{margin-bottom:0;padding-bottom:0}
+}
