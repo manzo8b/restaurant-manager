@@ -10,9 +10,10 @@ function model(state,ops,engine){
  const days=[];
  for(let day=1;day<=count;day++){
   const event=decisions.find(r=>r.day===day),openingLiquidity=liquidity,openingReceivable=receivable;
-  if(event)previous={efficiency:event.efficiency,satisfaction:event.satisfaction,safety:event.safety};
+  const closing=event?{efficiency:event.efficiency,satisfaction:event.satisfaction,safety:event.safety}:previous;
+  const service=event&&event.phase==='Chiusura'?previous:closing;
   const issues=ops.actions.filter(a=>a.day===day&&a.outcome==='issue').length;
-  const demand=48+(day%5)*6,capacity=Math.floor(60*previous.efficiency/100),served=previous.safety<70?0:Math.min(demand,capacity);
+  const demand=48+(day%5)*6,capacity=Math.floor(60*service.efficiency/100),served=service.safety<70?0:Math.min(demand,capacity);
   const hours=[12,13,14,19,20,21],weights=[15,20,10,15,25,15];let remaining=served;
   const hourly=hours.map((hour,i)=>{const guests=i===5?remaining:Math.floor(served*weights[i]/100);remaining-=guests;return {hour,guests,revenue:guests*3000}});
   const revenue=sum(hourly,'revenue'),food=served*750,beverage=served*150,labour=42000,overhead=18000,decisionCost=event?-event.deltaCash*100:0;
@@ -20,7 +21,8 @@ function model(state,ops,engine){
   const cashSales=Math.floor(revenue*30/100),posSales=revenue-cashSales,posSettlement=openingReceivable,collections=cashSales+posSettlement;
   receivable=posSales;liquidity=openingLiquidity+collections-expenses;
   const ledger=[{account:'Ricavi vendite',amount:revenue},{account:'Materie prime',amount:-food},{account:'Bevande',amount:-beverage},{account:'Personale',amount:-labour},{account:'Altri costi',amount:-overhead},{account:'Costi da decisioni',amount:-decisionCost}];
-  days.push({day,week:Math.ceil(day/7),issues,demand,capacity,served,serviceBlocked:previous.safety<70,hourly,revenue,food,beverage,labour,overhead,decisionCost,expenses,result,cashSales,posSales,posSettlement,collections,openingLiquidity,closingLiquidity:liquidity,openingReceivable,closingReceivable:receivable,averageTicket:served?revenue/served:null,foodPct:revenue?food/revenue*100:null,beveragePct:revenue?beverage/revenue*100:null,labourPct:revenue?labour/revenue*100:null,marginPct:revenue?result/revenue*100:null,ledger});
+  days.push({day,week:Math.ceil(day/7),issues,demand,capacity,served,serviceBlocked:service.safety<70,hourly,revenue,food,beverage,labour,overhead,decisionCost,expenses,result,cashSales,posSales,posSettlement,collections,openingLiquidity,closingLiquidity:liquidity,openingReceivable,closingReceivable:receivable,averageTicket:served?revenue/served:null,foodPct:revenue?food/revenue*100:null,beveragePct:revenue?beverage/revenue*100:null,labourPct:revenue?labour/revenue*100:null,marginPct:revenue?result/revenue*100:null,ledger});
+  previous=closing;
  }
  const totals=Object.fromEntries(['served','revenue','food','beverage','labour','overhead','decisionCost','expenses','result','cashSales','posSales','posSettlement','collections'].map(k=>[k,sum(days,k)]));
  totals.closingLiquidity=liquidity;totals.closingReceivable=receivable;
