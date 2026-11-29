@@ -70,3 +70,5 @@ Uso personale didattico con dati sintetici. Nessuna vendita, account o backend. 
 - v0.29 (preview): Performance Intelligence: confronto giorno precedente e stesso giorno settimana precedente, coppie settimanali omogenee, consuntivi categoria/reparto con quadrature, Food/Beverage/Prime Cost e report mensile con copertura esplicita. Dati manuali, solo scenario.
 
 - v0.30 preview: Sprint 9.0, ora operativa esplicita, scadenze intra-giorno, gate conservativi, verifica sequenza e contenuto storico, recupero protetto di archivio non valido, ripristino atomico e separazione snapshot laboratorio/scenario. Nessuna autorizzazione reale.
+
+- v0.31 preview: protezione registro locali, esportazione grezza di tutti gli archivi, ripristino registro validato, validazione prima di autosave e avviso persistente per modifiche non salvate, focus tastiera e reduced motion. Non ripristino atomico multi-locale.

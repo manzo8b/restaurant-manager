@@ -57,3 +57,5 @@ Persistenza reale dopo riavvio, Safari/iPhone, stampa completa, importazione int
 - Sprint 8.8.4 — Performance Intelligence v0.29: confronti temporali, categorie e attribuzione vendite per reparto, consumi, KPI, mensile; produttività specifica cucina/reparti e import POS da sviluppare. Audit generale prima di ulteriori sprint.
 
 - Sprint 9.0 — Stabilization & Quality Engineering v0.30 (preview): orario operativo simulato e gate temporali; validazione storico, recupero protetto, ripristino atomico, separazione snapshot. Collaudo browser e migrazione backup reali ancora aperti.
+
+- Sprint 9.1 — Data Reliability & UX Assurance (v0.31 preview): protezione registro e dati locali, esportazioni recupero, verifica prima di scrittura, avvisi visibili e test di regressione; collaudo browser ancora da completare.
