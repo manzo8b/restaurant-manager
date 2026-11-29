@@ -63,3 +63,6 @@ main.sim-shell{max-width:1180px;padding:24px;margin:auto;min-width:0}
 
 .sim-shell .day-symbol{display:none;font-size:.7rem;line-height:1}
 @media(max-width:350px){.sim-shell .day-symbol{display:block}}
+
+/* Print only the operational calendar and economic reports; no duplicated lessons or archive controls. */
+@media print{.sim-shell #sim-turn,.sim-shell #sim-learning,.sim-shell #sim-legal,.sim-shell #sim-archive,.sim-shell #sim-legacy-twin,.sim-shell #notice{display:none!important}.sim-shell .sim-panel section{border:0;padding:4px 0;margin:8px 0}.sim-shell .sim-overview-grid{display:block}.sim-shell .sim-overview-grid>section{margin:8px 0}.sim-shell #financial details{break-inside:auto}.sim-shell #financial summary{break-after:avoid}}
