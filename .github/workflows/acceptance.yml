@@ -23,6 +23,8 @@ jobs:
         run: |
           npm install --no-save playwright @axe-core/playwright
           npx playwright install --with-deps chromium webkit
+      - name: Compact Home browser acceptance
+        run: node tests/compact-home-smoke.cjs
       - name: Control Room browser smoke
         run: node tests/browser-smoke.cjs
       - name: Simulator browser smoke and visual evidence
