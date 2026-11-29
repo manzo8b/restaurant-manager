@@ -11,4 +11,4 @@ el('feedback').textContent=state.history.at(-1)?.feedback??'';el('history').repl
 el('print').onclick=()=>window.print();
 el('reset').onclick=()=>{if(confirm('Ricominciare e sostituire la sessione locale?')){state=engine.initial();save();render();el('event-title').focus()}};
 el('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({...state,reports:engine.reports(state)},null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='manzo-training-session.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};render();el('notice').textContent=restoreError;
-</script></body></html>
+</script><script src="./assets/js/legal-index.js"></script><script src="./assets/js/regulatory-hub.js"></script></body></html>
